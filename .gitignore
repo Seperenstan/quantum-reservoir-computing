@@ -1,0 +1,18 @@
+# Datasets (downloaded automatically by torchvision on first run)
+data/
+*.gz
+*-ubyte
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
